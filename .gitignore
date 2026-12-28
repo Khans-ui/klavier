@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+
+# Videos und eigene Lieder gehören nie ins Repo
+*.mp4
+*.m4v
+*.mov
+*.webm
+Klavier-Lieder*.json
